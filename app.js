@@ -5,7 +5,7 @@ var logger = require('morgan');
 
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
-const PORT=3000
+const PORT = process.env.PORT || 3000;
 
 var app = express();
 
